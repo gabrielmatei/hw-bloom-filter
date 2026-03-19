@@ -1,0 +1,15 @@
+# OS
+.DS_Store
+.claude
+
+# GHDL compiled objects
+work-obj08.cf
+*.o
+*.cf
+
+# GHDL elaboration artifacts
+e~*.o
+
+# Compiled simulation binaries
+tb_*
+!tb_*.vhd
